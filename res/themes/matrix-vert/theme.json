@@ -1,0 +1,48 @@
+{
+  "id": "matrix-vert",
+  "name": "Matrix vert",
+  "description": "Pluie de caractères verts sur fond noir.",
+  "windowOpacity": 85,
+  "palette": {
+    "background": "#0A0F0A",
+    "foreground": "#33FF66",
+    "cursorColor": "#00FF41",
+    "selectionBackground": "#1E5631",
+    "black": "#000000",
+    "red": "#D14D41",
+    "green": "#00C83A",
+    "yellow": "#B8D33B",
+    "blue": "#3FA37A",
+    "purple": "#6FB05C",
+    "cyan": "#2DD4A6",
+    "white": "#C8F7C5",
+    "brightBlack": "#3D5C45",
+    "brightRed": "#FF6B5E",
+    "brightGreen": "#00FF41",
+    "brightYellow": "#D4FF5E",
+    "brightBlue": "#5EE0A3",
+    "brightPurple": "#9BE89B",
+    "brightCyan": "#7DFFD4",
+    "brightWhite": "#E8FFE8"
+  },
+  "prompt": {
+    "brackets": "#00FF41",
+    "segment1": "#0B6E2F",
+    "segment2": "#128C3E",
+    "segment3": "#1AA84B",
+    "segment4": "#22C55E",
+    "text": "#E8FFE8",
+    "time": "#7DFFD4",
+    "root": "#D4FF5E"
+  },
+  "image": {
+    "file": "image.png",
+    "cropTop": 0.0,
+    "cropBottom": 1.0,
+    "padRight": 0.05,
+    "opacity": 0.95,
+    "threshold": 8,
+    "softness": 140,
+    "fadeLeft": 0.45
+  }
+}

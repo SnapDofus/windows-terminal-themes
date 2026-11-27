@@ -1,0 +1,48 @@
+{
+  "id": "bleu-ocean",
+  "name": "Bleu océan",
+  "description": "Bleus glacés avec une touche de rose néon.",
+  "windowOpacity": 85,
+  "palette": {
+    "background": "#0A1020",
+    "foreground": "#CFE8FF",
+    "cursorColor": "#5CC8FF",
+    "selectionBackground": "#1E3A5F",
+    "black": "#0A0F1A",
+    "red": "#FF4F8B",
+    "green": "#4FD6BE",
+    "yellow": "#FFD580",
+    "blue": "#3D8BFF",
+    "purple": "#A77BFF",
+    "cyan": "#3DD6FF",
+    "white": "#DCEBFF",
+    "brightBlack": "#4A5A78",
+    "brightRed": "#FF7AA8",
+    "brightGreen": "#7FF0D9",
+    "brightYellow": "#FFE6A8",
+    "brightBlue": "#7AB2FF",
+    "brightPurple": "#C6A6FF",
+    "brightCyan": "#8AE9FF",
+    "brightWhite": "#FFFFFF"
+  },
+  "prompt": {
+    "brackets": "#5CC8FF",
+    "segment1": "#0B3D91",
+    "segment2": "#1565C0",
+    "segment3": "#E0407B",
+    "segment4": "#7B4DFF",
+    "text": "#FFFFFF",
+    "time": "#8AE9FF",
+    "root": "#FFD580"
+  },
+  "image": {
+    "file": "image.jpg",
+    "cropTop": 0.0,
+    "cropBottom": 0.92,
+    "padRight": 0.15,
+    "opacity": 0.8,
+    "threshold": 22,
+    "softness": 110,
+    "fadeLeft": 0.35
+  }
+}

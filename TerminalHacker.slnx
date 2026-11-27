@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TerminalHacker.App/TerminalHacker.App.csproj" />
+    <Project Path="src/TerminalHacker.Core/TerminalHacker.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TerminalHacker.Tests/TerminalHacker.Tests.csproj" />
+  </Folder>
+</Solution>

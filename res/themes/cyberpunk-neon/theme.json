@@ -1,0 +1,48 @@
+{
+  "id": "cyberpunk-neon",
+  "name": "Cyberpunk néon",
+  "description": "Jaune, cyan et rose néon, ambiance « Game Over ».",
+  "windowOpacity": 85,
+  "palette": {
+    "background": "#0D0B14",
+    "foreground": "#00F0FF",
+    "cursorColor": "#FCEE0A",
+    "selectionBackground": "#3B1F5C",
+    "black": "#000000",
+    "red": "#FF2A6D",
+    "green": "#05FFA1",
+    "yellow": "#FCEE0A",
+    "blue": "#01C5FF",
+    "purple": "#D300C5",
+    "cyan": "#00F0FF",
+    "white": "#E6E6F0",
+    "brightBlack": "#5A5470",
+    "brightRed": "#FF5C8D",
+    "brightGreen": "#5CFFC4",
+    "brightYellow": "#FFF566",
+    "brightBlue": "#6BDCFF",
+    "brightPurple": "#F06BFF",
+    "brightCyan": "#7DF9FF",
+    "brightWhite": "#FFFFFF"
+  },
+  "prompt": {
+    "brackets": "#FCEE0A",
+    "segment1": "#D300C5",
+    "segment2": "#00A8C6",
+    "segment3": "#FF2A6D",
+    "segment4": "#7A00FF",
+    "text": "#FFFFFF",
+    "time": "#00F0FF",
+    "root": "#FCEE0A"
+  },
+  "image": {
+    "file": "image.jpg",
+    "cropTop": 0.0,
+    "cropBottom": 0.97,
+    "padRight": 0.15,
+    "opacity": 0.8,
+    "threshold": 22,
+    "softness": 110,
+    "fadeLeft": 0.35
+  }
+}

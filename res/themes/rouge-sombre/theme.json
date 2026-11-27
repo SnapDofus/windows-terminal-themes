@@ -1,0 +1,48 @@
+{
+  "id": "rouge-sombre",
+  "name": "Rouge sombre",
+  "description": "Rouge sang et noir, ambiance « red team ».",
+  "windowOpacity": 85,
+  "palette": {
+    "background": "#120A0A",
+    "foreground": "#F2D7D7",
+    "cursorColor": "#FF2B2B",
+    "selectionBackground": "#5C1414",
+    "black": "#000000",
+    "red": "#E0201B",
+    "green": "#8FB573",
+    "yellow": "#D9A441",
+    "blue": "#7A8FBF",
+    "purple": "#B0466C",
+    "cyan": "#6FA8A8",
+    "white": "#D8CCCC",
+    "brightBlack": "#5C4545",
+    "brightRed": "#FF4D4D",
+    "brightGreen": "#A8D08D",
+    "brightYellow": "#F2C46D",
+    "brightBlue": "#9AB0E0",
+    "brightPurple": "#D9668F",
+    "brightCyan": "#8CC8C8",
+    "brightWhite": "#FFFFFF"
+  },
+  "prompt": {
+    "brackets": "#FF2B2B",
+    "segment1": "#7A0E0E",
+    "segment2": "#A31515",
+    "segment3": "#C41E1E",
+    "segment4": "#E02B2B",
+    "text": "#FFFFFF",
+    "time": "#FF8080",
+    "root": "#F2C46D"
+  },
+  "image": {
+    "file": "image.jpg",
+    "cropTop": 0.0,
+    "cropBottom": 0.85,
+    "padRight": 0.15,
+    "opacity": 0.8,
+    "threshold": 22,
+    "softness": 110,
+    "fadeLeft": 0.35
+  }
+}

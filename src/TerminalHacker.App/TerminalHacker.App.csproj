@@ -1,0 +1,25 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <!-- Pour ColorDialog uniquement -->
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>TerminalHacker</AssemblyName>
+    <RootNamespace>TerminalHacker.App</RootNamespace>
+    <ApplicationIcon>..\..\res\app.ico</ApplicationIcon>
+    <Product>Terminal Hacker</Product>
+    <Version>2.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Using Remove="System.Windows.Forms" />
+    <Using Remove="System.Drawing" />
+    <Using Include="System.IO" />
+    <ProjectReference Include="..\TerminalHacker.Core\TerminalHacker.Core.csproj" />
+  </ItemGroup>
+
+</Project>

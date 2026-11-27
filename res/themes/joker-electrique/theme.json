@@ -1,0 +1,48 @@
+{
+  "id": "joker-electrique",
+  "name": "Joker électrique",
+  "description": "Violet, bleu électrique et jaune, façon Joker.",
+  "windowOpacity": 85,
+  "palette": {
+    "background": "#100A18",
+    "foreground": "#E5D4FF",
+    "cursorColor": "#F5E14B",
+    "selectionBackground": "#3E2466",
+    "black": "#000000",
+    "red": "#FF3D6E",
+    "green": "#7CFF4F",
+    "yellow": "#F5E14B",
+    "blue": "#4F7BFF",
+    "purple": "#9D4DFF",
+    "cyan": "#4FD8FF",
+    "white": "#E6E0F5",
+    "brightBlack": "#5E527A",
+    "brightRed": "#FF6F95",
+    "brightGreen": "#A6FF85",
+    "brightYellow": "#FFF07A",
+    "brightBlue": "#7FA0FF",
+    "brightPurple": "#C08BFF",
+    "brightCyan": "#85E6FF",
+    "brightWhite": "#FFFFFF"
+  },
+  "prompt": {
+    "brackets": "#F5E14B",
+    "segment1": "#5B1FA8",
+    "segment2": "#7B2FD0",
+    "segment3": "#2F5BFF",
+    "segment4": "#1FA84F",
+    "text": "#FFFFFF",
+    "time": "#85E6FF",
+    "root": "#FF3D6E"
+  },
+  "image": {
+    "file": "image.jpg",
+    "cropTop": 0.0,
+    "cropBottom": 0.92,
+    "padRight": 0.15,
+    "opacity": 0.8,
+    "threshold": 22,
+    "softness": 110,
+    "fadeLeft": 0.35
+  }
+}

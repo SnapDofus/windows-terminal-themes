@@ -1,0 +1,48 @@
+{
+  "id": "hacker-violet",
+  "name": "Hacker violet",
+  "description": "Le thème d'origine : couleurs Aurelia et hacker masqué.",
+  "windowOpacity": 85,
+  "palette": {
+    "background": "#1A1A1A",
+    "foreground": "#EA549F",
+    "cursorColor": "#EA549F",
+    "selectionBackground": "#714896",
+    "black": "#000000",
+    "red": "#E92888",
+    "green": "#4EC9B0",
+    "yellow": "#CE9178",
+    "blue": "#579BD5",
+    "purple": "#714896",
+    "cyan": "#00B6D6",
+    "white": "#EAEAEA",
+    "brightBlack": "#797979",
+    "brightRed": "#EB2A88",
+    "brightGreen": "#1AD69C",
+    "brightYellow": "#E9AD95",
+    "brightBlue": "#9CDCFE",
+    "brightPurple": "#975EAB",
+    "brightCyan": "#2BC4E2",
+    "brightWhite": "#EAEAEA"
+  },
+  "prompt": {
+    "brackets": "#FF23FF",
+    "segment1": "#7F00FF",
+    "segment2": "#9F33FF",
+    "segment3": "#C1137B",
+    "segment4": "#E92887",
+    "text": "#FFFFFF",
+    "time": "#007ACC",
+    "root": "#B5B50D"
+  },
+  "image": {
+    "file": "image.jpg",
+    "cropTop": 0.07,
+    "cropBottom": 0.8,
+    "padRight": 0.18,
+    "opacity": 0.8,
+    "threshold": 22,
+    "softness": 110,
+    "fadeLeft": 0.35
+  }
+}
