@@ -1,48 +1,73 @@
-# Terminal Hacker
+# Terminal Hacker — Windows Terminal theme editor & theme maker
 
-Studio de thèmes pour Windows Terminal : choisis un thème, ajuste ses couleurs et son image de fond avec un aperçu en
-direct, applique-le d'un clic. Un bouton remet le terminal exactement comme avant.
+🇫🇷 [Version française](README.fr.md)
 
-## Téléchargement
+**Terminal Hacker** is a free, open-source **Windows Terminal theme editor**. Pick a theme, tweak the color scheme
+and the background image with a live preview, and apply it in one click — including a matching
+**Oh My Posh** prompt and a Nerd Font. One button restores your original terminal.
 
-Télécharge `TerminalHacker.exe` dans la dernière version de la page
-[Releases](https://github.com/SnapDofus/windows-terminal-themes/releases/latest), puis double-clique dessus.
-L'exe est autonome : rien à installer, fonctionne sur tout Windows 10/11 64 bits.
+![Terminal Hacker — 6 Windows Terminal themes with background images](docs/screenshots/themes-grid.png)
 
-> Au premier lancement, Windows peut afficher « Windows a protégé votre ordinateur » (l'exe n'est pas signé) :
-> clique sur « Informations complémentaires » puis « Exécuter quand même ».
+**[⬇ Download TerminalHacker.exe](https://github.com/SnapDofus/windows-terminal-themes/releases/latest)** —
+portable, nothing to install, Windows 10 / 11 (64-bit).
 
-## Utilisation
+## Features
 
-- **Galerie** (à gauche) : 6 thèmes intégrés + tes thèmes perso.
-- **Éditeur** (à droite) : nom, image (import avec détourage automatique du fond sombre), zoom, position, opacité,
-  seuil de détourage, opacité de la fenêtre, 20 couleurs du terminal, 8 couleurs du prompt.
-- **Appliquer au terminal** : installe si besoin Windows Terminal, Oh My Posh et la police CaskaydiaCove Nerd Font
-  (connexion Internet requise), puis applique le thème.
-- **Restaurer le terminal d'origine** : remet `settings.json`, les profils PowerShell et la politique d'exécution comme
-  avant la première application.
-- **Exporter / Importer** : partage un thème sous forme de fichier `.ththeme`.
+- **6 built-in themes**: Hacker Violet, Ocean Blue, Cyberpunk Neon, Electric Joker, Matrix Green, Dark Red.
+- **Live theme editor**: all 20 Windows Terminal colors (background, foreground, cursor, selection, 16 ANSI colors)
+  and the 8 colors of the PowerShell prompt, with a realistic preview.
+- **Background image with automatic background removal**: import any picture (even Pinterest downloads without an
+  extension); dark areas become transparent so the character blends into the terminal. Adjust zoom, position,
+  opacity, threshold and edge fade.
+- **One-click apply**: updates `settings.json`, generates an Oh My Posh prompt, installs Oh My Posh and the
+  CaskaydiaCove Nerd Font if needed (via winget), and sets up your PowerShell profile.
+- **Restore the original terminal**: puts `settings.json`, PowerShell profiles and the execution policy back exactly
+  as they were before.
+- **Share themes**: export / import `.ththeme` files.
+- Works with Windows Terminal, Windows Terminal Preview, Windows PowerShell 5.1 and PowerShell 7.
 
-Ligne de commande (journal dans `%TEMP%\terminal-hacker.log`) :
+![Terminal Hacker app: theme gallery, live preview and editor](docs/screenshots/app.png)
+
+## Themes
+
+| Hacker Violet | Ocean Blue | Cyberpunk Neon |
+| --- | --- | --- |
+| ![Hacker Violet Windows Terminal theme](docs/screenshots/hacker-violet.png) | ![Ocean Blue Windows Terminal theme](docs/screenshots/bleu-ocean.png) | ![Cyberpunk Neon Windows Terminal theme](docs/screenshots/cyberpunk-neon.png) |
+| **Electric Joker** | **Matrix Green** | **Dark Red** |
+| ![Electric Joker Windows Terminal theme](docs/screenshots/joker-electrique.png) | ![Matrix Green Windows Terminal theme](docs/screenshots/matrix-vert.png) | ![Dark Red Windows Terminal theme](docs/screenshots/rouge-sombre.png) |
+
+## How to use
+
+1. Download `TerminalHacker.exe` from the [latest release](https://github.com/SnapDofus/windows-terminal-themes/releases/latest).
+2. Double-click it. If Windows shows "Windows protected your PC" (the exe is not signed), click
+   **More info** → **Run anyway**.
+3. Pick a theme on the left, adjust it on the right, click **Apply to terminal**.
+4. Open a new PowerShell tab in Windows Terminal.
+
+The app interface is in French. An internet connection is needed the first time (to install Oh My Posh and the font).
+
+Command line (log written to `%TEMP%\terminal-hacker.log`):
 
 ```
 TerminalHacker.exe --list
-TerminalHacker.exe --apply <id>
+TerminalHacker.exe --apply <theme-id>      e.g. --apply matrix-vert
 TerminalHacker.exe --restore
-TerminalHacker.exe --show <id>        ouvre la fenêtre sur ce thème
-... --test <dossier>                  travaille sur un faux settings.json dans <dossier>
+TerminalHacker.exe --show <theme-id>       open the window on that theme
+... --test <folder>                        work on a fake settings.json in <folder>
 ```
 
-## Où sont les fichiers
+## Where files go
 
-| Quoi | Où |
+| What | Where |
 | --- | --- |
-| Thèmes perso | `%LOCALAPPDATA%\TerminalHacker\themes\<id>\` |
-| Image de fond appliquée | `%LOCALAPPDATA%\TerminalHacker\current\bg-*.png` |
-| État + sauvegardes de settings.json | `%LOCALAPPDATA%\TerminalHacker\state.json`, `sauvegardes\` |
-| Prompt Oh My Posh | `~\.config\oh-my-posh\terminal-hacker.omp.json` |
+| Your themes | `%LOCALAPPDATA%\TerminalHacker\themes\<id>\` |
+| Applied background image | `%LOCALAPPDATA%\TerminalHacker\current\bg-*.png` |
+| State + settings.json backups | `%LOCALAPPDATA%\TerminalHacker\state.json`, `sauvegardes\` |
+| Oh My Posh prompt | `~\.config\oh-my-posh\terminal-hacker.omp.json` |
 
-## Développement
+## Build from source
+
+Requires the .NET 10 SDK.
 
 ```
 dotnet test                                   # 10 tests
@@ -50,19 +75,20 @@ dotnet run --project src\TerminalHacker.App
 dotnet publish src\TerminalHacker.App -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -p:IncludeNativeLibrariesForSelfExtract=true -p:EnableCompressionInSingleFile=true -o dist
 ```
 
-- `src/TerminalHacker.Core` : modèle de thème, magasin de thèmes, détourage d'image, génération du prompt,
-  modification de Windows Terminal / PowerShell.
-- `src/TerminalHacker.App` : interface WPF.
-- `res/themes/<id>/` : thèmes intégrés (`theme.json` + image), embarqués dans l'exe.
-  `python tools/make_themes.py res/themes` régénère les `theme.json` et l'image Matrix.
-- `legacy/` : la v1 (WinForms, un seul thème).
+- `src/TerminalHacker.Core` — theme model, theme store, image background removal, Oh My Posh prompt generation,
+  Windows Terminal / PowerShell configuration.
+- `src/TerminalHacker.App` — WPF user interface.
+- `res/themes/<id>/` — built-in themes (`theme.json` + image), embedded in the exe.
+  `python tools/make_themes.py res/themes` regenerates the `theme.json` files and the Matrix image.
 
-## Licence et crédits
+Contributions and new themes are welcome: open an issue or a pull request.
 
-- Code sous licence [MIT](LICENSE).
-- Jeu de couleurs « Aurelia » et disposition du prompt « purple-man » adaptés de
+## License and credits
+
+- Code under the [MIT license](LICENSE).
+- The "Aurelia" color scheme and the "purple-man" Oh My Posh prompt layout are adapted from
   [mobilemancer/windows-terminal-aurelia](https://github.com/mobilemancer/windows-terminal-aurelia) (MIT).
-- **Images** : l'image du thème Matrix vert est générée par `tools/make_themes.py`. Les images des thèmes Hacker violet,
-  Bleu océan, Cyberpunk néon, Rouge sombre et Joker électrique ont été trouvées sur Pinterest et appartiennent à leurs
-  auteurs respectifs (personnages © leurs ayant droits). Elles ne sont pas couvertes par la licence MIT.
-  Si tu es l'auteur de l'une d'elles et souhaites qu'elle soit retirée ou créditée, ouvre une issue.
+- **Images**: the Matrix Green image is generated by `tools/make_themes.py`. The images of the Hacker Violet,
+  Ocean Blue, Cyberpunk Neon, Dark Red and Electric Joker themes were found on Pinterest and belong to their
+  respective authors (characters © their rights holders). They are not covered by the MIT license.
+  If you are the author of one of them and want it removed or credited, please open an issue.
